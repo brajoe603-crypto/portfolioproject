@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JOSEPH NTI | Graphic Designer</title>
+
+<style>
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5efe9;
+    color: #3b2a1a;
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #5a3e2b;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 50px;
+    background: #e6d3c1;
+}
+
+.hero-text {
+    max-width: 50%;
+    animation: fadeLeft 1.2s ease;
+}
+
+.hero-image {
+    width: 340px;
+    height: 420px;
+    background: #c4a484;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-weight: bold;
+    animation: fadeRight 1.2s ease;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    padding: 60px 50px;
+}
+
+/* ===== WORK SLIDER ===== */
+.works {
+    padding: 60px 50px;
+    background: #e6d3c1;
+}
+
+.slider-container {
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+    animation: slide 20s linear infinite;
+}
+
+.slider:hover {
+    animation-play-state: paused;
+}
+
+.work-box {
+    min-width: 300px;
+    height: 200px;
+    margin-right: 20px;
+    background: #c4a484;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+.work-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.work-box:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* ===== SKILLS ===== */
+.skills {
+    padding: 60px 50px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.bar {
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.fill {
+    height: 12px;
+    background: #5a3e2b;
+    border-radius: 10px;
+    animation: grow 2s ease forwards;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #5a3e2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ===== MODAL ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes slide {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@keyframes fadeLeft {
+    from { opacity: 0; transform: translateX(-40px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes grow {
+    from { width: 0; }
+    to { width: var(--level); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>JOSEPH NTI</h1>
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>Graphic Designer</h2>
+        <p>
+            II am a versatile graphic design professional specializing in the creation of clean, professional, and visually powerful assets for both digital and physical mediums.
+Leveraging expert-level proficiency in Adobe Photoshop (for detailed raster graphics and photo manipulation) and Adobe Illustrator (for crisp, scalable vector artwork), I translate complex concepts into high-impact visuals.
+My capabilities extend into the realm of product design and manufacturing, including the design and production of beautiful, high-quality printed T-shirts. I handle the full workflow, from initial creative concept development and color separation/pre-press preparation to ensuring optimal print execution that guarantees vibrant colors, lasting durability, and garment quality
+        </p>
+    </div>
+
+    <div class="hero-image">
+    <img src="photo.jpg" alt="JOSEPH NTI">
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+       I am JOSEPH NTI, a passionate and results-driven Graphic Designer dedicated to helping brands define their visual voice.
+
+My focus is on branding, logo design, and modern visual communication, where I specialize in transforming abstract ideas into concrete, impactful designs that attract, engage, and retain target audiences.
+
+Core Expertise & Tools:
+
+I generate clean, professional, and visually powerful designs across digital and physical platforms.
+
+I leverage expert-level proficiency in Adobe Photoshop (for detailed digital assets) and Adobe Illustrator (for crisp, scalable vector graphics essential for branding).
+
+Bridging Design to Product:
+
+Beyond foundational design, my expertise includes the design and full production of beautiful, high-quality printed T-shirts. I handle the entire process, from initial conceptualization and creative artwork preparation to pre-press optimization and ensuring flawless print execution that guarantees durability and visual impact.
+
+My commitment is to deliver sophisticated visual solutions that are not only aesthetically superior but are strategically aligned with business goals
+    </p>
+</section>
+
+<!-- WORKS -->
+<section class="works">
+    <h2>My Works</h2>
+    <div class="slider">
+    <div class="work-box" onclick="openModal('projects/project1.jpg')">
+        <img src="projects/project1.jpg" alt="Project 1">
+    </div>
+
+    <div class="work-box" onclick="openModal('projects/project2.jpg')">
+        <img src="projects/project2.jpg" alt="Project 2">
+    </div>
+
+    <div class="work-box" onclick="openModal('projects/project3.png')">
+        <img src="projects/project3.png" alt="Project 3">
+    </div>
+
+    <div class="work-box" onclick="openModal('projects/project4.jpg')">
+        <img src="projects/project4.jpg" alt="Project 4">
+    </div>
+
+    <div class="work-box" onclick="openModal('projects/project5.jpg')">
+        <img src="projects/project5.jpg" alt="Project 5">
+    </div>
+
+    <div class="work-box" onclick="openModal('projects/project6.jpg')">
+        <img src="projects/project6.jpg" alt="Project 6">
+    </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        Adobe Photoshop
+        <div class="bar"><div class="fill" style="--level:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        Adobe Illustrator
+        <div class="bar"><div class="fill" style="--level:85%"></div></div>
+    </div>
+
+    <div class="skill">
+        Branding & Logo Design
+        <div class="bar"><div class="fill" style="--level:80%"></div></div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>
+  <strong>Email:</strong> 
+  <a href="mailto:brajoe603@gmail.com?subject=Graphic Design Inquiry">brajoe603@gmail.com</a>
+</p>
+
+<p>
+  <strong>WhatsApp / Mobile:</strong> 
+  <a href="https://wa.me/233557200372">
+    +233 55 720 0372
+  </a>
+</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="closeModal()">
+    <div class="modal-content">
+        <img id="modalImage" src="" alt="Project Preview" style="width:100%; border-radius:10px;">
+</div>
+
+
+<script>
+function openModal(imageSrc) {
+    document.getElementById("modal").style.display = "flex";
+    document.getElementById("modalImage").src = imageSrc;
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
